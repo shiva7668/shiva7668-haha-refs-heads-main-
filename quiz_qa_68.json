@@ -1,0 +1,1201 @@
+[
+  {
+    "qNo": "1.",
+    "question": "ढलान पर वाहन पार्क करते समय, हैंड ब्रेक लगाने के अलावा, गियर भी लगा होना चाहिए।",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "न्यूट्रल गिअर"
+      },
+      {
+        "slNo": "2",
+        "text": "पहला गियर"
+      },
+      {
+        "slNo": "3",
+        "text": "वापसी मुड़ना"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "3",
+      "text": "वापसी मुड़ना"
+    }
+  },
+  {
+    "qNo": "14.",
+    "question": "यह चिह्न दर्शाता है",
+    "imagePrefix": "/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/",
+    "options": [
+      {
+        "slNo": "1",
+        "text": "दाहिनी ओर हेयर पिन मोड़"
+      },
+      {
+        "slNo": "2",
+        "text": "दाएँ ऊपर और नीचे"
+      },
+      {
+        "slNo": "3",
+        "text": "दाईं ओर उतरें"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "1",
+      "text": "दाहिनी ओर हेयर पिन मोड़"
+    },
+    "savedAt": "2026-12-27T05:34:19.563Z"
+  },
+  {
+    "qNo": "3.",
+    "question": "कौन सा चिह्न \"एक्सल लोड लिमिट\" को दर्शाता है?",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "3",
+      "text": ""
+    }
+  },
+  {
+    "qNo": "4.",
+    "question": "टायरों में हवा का दबाव जांचें",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "जब टायर ठंडे हों"
+    }
+  },
+  {
+    "qNo": "5.",
+    "question": "यह चिह्न दर्शाता है",
+    "imagePrefix": "/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCABkAFYDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD0CiiigAoopOnWgCC9uks7dpXGcdFzjNZlv4gVpCs8W1SeGU9B71Q1S9a9uyqHMaHamO/vUF3ZT2gQzKcFc8c49q4515c3ubI9SlhYcqVTdnYKQyhlIIIyCO9LWNoF/wCchtXOXjGVOeorZrqhJSV0efVpunNxYUUUVRmFFFFABRRRQAVka/qH2aAwJ/rJF59l/wDr9K0rmdLa3eZyAqDPJxn2riWkm1bUSMEvIx6Dovp9BWNadlZbs7sHQ55c8vhRraBaefMbhwDGnC+hNb91AtzbvE4+8MZ9KLS3S1tkhQABR+ZqanTpqEbGNes6lTmXyOFQy6bfg4KvG2COmcdvx4rtLa4S6t0mjOVcZrD8UaeGUXsancPlfHp2NVvDOoeTP9kkYeXIfkz2b/69Zw/dz5eh3V4/WaCrR3W51dFFFdJ5IUUUUAFFFZ+s3/8AZ9izr/rW+VB7+tJtJXZUIuclFbsw/E2o+fMLSM/u4zliO7f/AFqveGtO8mL7XIDvcYUEdBWLotib++G7OxDuc10es6xDoyWysF/eOFwTgKg6n8OK56ac5c7PSxco0KaoQ+Zq0Vz/APwltgL24i8yIwxRb0lD8SHGSo/P9KibxhZjSkuMp9qbrb7uVOccn6c103PLOikjSWNkkUMrDBBrhtRspdO1AouQB8yN7etdJaeIbW81YWULKyNHuWQHq3938ql13T/t9n8gJli+ZAO/qKyqw5ldbnbg6/sp2ezJtKvlv7JJeA44cehq7XEaJfmwvNzNiJztcE9Pf8K7YEEAggg9CKdOfMicXQ9jUstnsLRRRWhyCEgAkkADqTXE65dtqGofIDsT5E963fEl+1tbLBHkPL1b0FZXhuzSe786UjEf3VPc1zVnzNQR6mDgqVN4iXyN/RbAWNiqsB5r8uayPGrwLHYiUgMJs89l7/0rpQykZDDH1qpqGl2+ovbtcbv3D71AIwfY+3FbxioqyPOqTc5OUt2cRPcad/amqOrwGBoSISehbA6eh61XuZbL+wbWFHi+1DcHCnD/AHh1/Wu3fw/YPdXNwyHdcJsK4XanAGVGODx1qKTwxYSWMNpmRViBw4I3Nk55OOelPUkxvD/2M+KXMJjKi3Hl7em7C5x743V2dZtpodnZai15Au1jGECYGF9x7mtKmI5LxDp4tpzNGgEbjr6GtPw3ema1NvIfniA2knllNad5bJd2zwuOo4Poa4m3uJLDURIudyNgj1HpXLJezndbM9al/tVB038UTvaKit5kuIEmjOVcZ+ntRXUtTymraMxPEOkXF5OtxbDedu1lyARjvzWGdK1BGI+yTZ6Ehc/qK7yisp0lJ3O2jjp048tk0cEdO1D/AJ9Z/wDvg0n2C+yR9luOOv7tq76stbxbPUbmO5Dos8gaNzyuAig/TkVDoxW7No5hN6KCOVNjqB62t0frG1KLLUVHFvdD2CNXeKQwBUgg9CKWj2EQ/tKX8qOCNrqIxmC656ZRqFstQX7ttdD6RtXaXc7QyWqqARLNsb6bWP8ASrNP2C3uH9pP+RHBNBf9oboexDf4UkdheSZCW8u4EZ+Q5H449676ij2C7h/aUukUUNGtZbPT0hmbLAk4/u57UVforZKysebOTlJyfUKKKKZIVnXFtbavHIkq/NDIyBgeQf8AOK0aw9U1GTStQHlxxmCRQ7rjBLZwTn1wBUTkkve2NqMZynanuUHg1PQ33QO0tuOTxlPxHatS08RWc6r5zeS57N0/OrNjqlrqC7Y2w5HMb9cf1qC80CzuWZ0Bhkb+JTx+VQk1rB6HTKcJPlrxs+6LN0VeewKkMpmJBHI/1b1crE0TSXspZTcoGKMDE+eOhBwO1bdaRbauzjqRUZNRd0FFFFUQFFFFABRRRQAVUm063ntzBMDIpZnyx5BJJ4P40UUmk9yoNppo46+t1tNSaCJm2qcAk8jmt7Q9SuJ5fs8zBwv8bfePGetFFctPSZ7WMV6KbNa5laOW1VcYkl2t9NjH+YFWKKK6zwwooooAKKKKAP/ZUgAH8PkGAAAFBfos3RFXLU0=",
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "1",
+      "text": "संरक्षित लेवल क्रॉस"
+    }
+  },
+  {
+    "qNo": "6.",
+    "question": "आप गाड़ी चला रहे हैं और यात्रा के दौरान आपकी तबीयत खराब है और आप ध्यान केंद्रित नहीं कर पा रहे हैं, ऐसे में आपको क्या करना चाहिए?",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "3",
+      "text": "किसी सुरक्षित स्थान पर रुकें और यदि संभव हो तो चिकित्सा सहायता लें।"
+    }
+  },
+  {
+    "qNo": "7.",
+    "question": "आप दो लेन वाली सड़क पर गाड़ी चला रहे हैं, आपके आगे वाली गाड़ी बहुत धीमी गति से चल रही है और आगे का रास्ता ओवरटेक करने के लिए साफ है, आपको चाहिए...",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "वाहन को दाहिनी ओर से ओवरटेक करें।"
+    }
+  },
+  {
+    "qNo": "9.",
+    "question": "क्या आप किसी ऐसे व्यक्ति को वाहन चलाने की अनुमति दे सकते हैं जिसके पास वैध लाइसेंस नहीं है?",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "हां, क्योंकि ड्राइवर ही पूरी तरह से जिम्मेदार है।"
+      },
+      {
+        "slNo": "2",
+        "text": "नहीं, क्योंकि यह एक गंभीर अपराध है।"
+      },
+      {
+        "slNo": "3",
+        "text": "यह अपराध तभी माना जाएगा जब वाहन किसी दुर्घटना में शामिल हो।"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "नहीं, क्योंकि यह एक गंभीर अपराध है।"
+    },
+    "savedAt": "2026-12-27T05:44:23.582Z"
+  },
+  {
+    "qNo": "9.",
+    "question": "जब कोई वाहन रात के समय सड़क के किनारे खड़ा होता है",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "3",
+      "text": "पार्क की बत्ती जलती रहेगी"
+    }
+  },
+  {
+    "qNo": "10.",
+    "question": "यदि शराब पीकर वाहन चलाते हुए पकड़ा जाता है, तो चालक को निम्नलिखित दंड का सामना करना पड़ सकता है…",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "1",
+      "text": "छह महीने तक का कारावास या 2000 रुपये का जुर्माना या दोनों हो सकते हैं।"
+    }
+  },
+  {
+    "qNo": "11.",
+    "question": "मोटर वाहन अधिनियम 1988 की धारा 131 चालक के कर्तव्यों को निर्धारित करती है।",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "3",
+      "text": "असुरक्षित रेलवे लेवल क्रॉसिंग पर बरती जाने वाली सावधानियों के संबंध में"
+    }
+  },
+  {
+    "qNo": "12.",
+    "question": "जब कोई नेत्रहीन व्यक्ति सफेद छड़ी पकड़े सड़क पार करता है...",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "1",
+      "text": "वाहन चालक को सफेद छड़ी को वाहन रोकने के यातायात संकेत के रूप में समझना चाहिए।"
+    }
+  },
+  {
+    "qNo": "13.",
+    "question": "जहां सड़क पर फिसलन भरी सड़क का संकेत दिखाई दे, वहां चालक को",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "1",
+      "text": "गियर बदलकर गति कम करें"
+    }
+  },
+  {
+    "qNo": "14.",
+    "question": "यह संकेत दर्शाता है…",
+    "imagePrefix": "iVBORw0KGgoAAAANSUhEUgAAAGwAAABsCAIAAAAABMCaAAAACXBIWXMAAAsTAAALEwEAmpwYAAAgAElEQVR4nNy9WbNk13Um9q219t7nnMy8mXesGVWFGQRIimySGlrU1INCDnVE224/WA6H2w+OsH+G/oQj7BfLVj/Y0dFtWS211C21KKlblEiKzQkEQIwEUKgBVXXrDjmdc/Zea/khswaAZBEoFOE2V9y4lZX35Mk8X669xm+vQ+6OHyUGMAC4OxHdedrvPnAAbDAzZlY3AO4qIkQCB9wBOIGI3N3JCAR3IvmRb7p+4w8l/CGPf8hC9wPRAXo/gu+TUkq3bDXn0XiTiObzad/3Bg8so9EohOiE9756BRDf/7T//5L7gvgD4q5EBDDMu9yratM0mouZpapyODmZec7dpbfeEsKJU6ebjRHzTxVkPygfaCGsgF4h6FB3LZYPDvaJCLCQJNWVw0EOBglVTR2Fv//yywc3rvV9e+9JfvDxT4GEH3vEnQsmIlPN2sdQhRBOnjwJErpjv4hoZS0JDswX09y1OWeHrs5wryb+lGnl/TTRcPfi3R3O7XyhxZkDwERCqzM4AyBg9QCAw+eLtgDFDSQrO/hTpn33yv00kUBrW0ZEgHZ935dRU+MH/PXKBQGAOTER6MKjj+/s7OScp4dHYXs7xuj+U6V998r9HIsD5ADB4OTo5guY16MhmO4ecM/xBmfQKjJaoXztnUtXL7198vz53b29lOo70Ls7gfDTgur9ljNhbeDI4WqLxUIJYDKzuwe851y0WvXwle7aid290vbX3rx0dHhYLN81mystdgC2+g7ddb3qb5/Nff2f9b9+92+2fmR+r6Ewxz368HFajx/vnW8v0wLmwWBw+6rfL+7ua+/ioLuXczSfzufz6XSac7578Oq8BAcDZlAiARgOuo0VkZmj79u+W2peqvZOBgfM2QmAgQgMrCN5MN37vh+nnv947wyAyHPO5A4zEDHLyif7Wq1umzs1CIPXltSdXn311aPrB6fOD4mIf8hVlZVCEgQra0C0mHVvfv+tN1988503375y+ebsxrEWCjU3TbO7Ozpz4czFZx4/99iZrRObqarWH2CFI4B7LLV/jCh+IBDd/d0rV0epRjOCsAsBIGYrhQASIQBCIJRSRIRAmstbr7/x7W98c2NjtLG9OR6PY6yAtWKvL8/CeiU45rP2+a9/7at/8dWXvvna5beutwst8yyhbrY36mbcTufz6XSac7578Hz",
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "1",
+      "text": "आगे से वाहन रोकने का अनुरोध"
+    }
+  },
+  {
+    "qNo": "15.",
+    "question": "आप गाड़ी रिवर्स कर रहे हैं। रिवर्स करते समय आपको मुख्य रूप से देखना चाहिए।",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "पीछे की विंडस्क्रीन के माध्यम से"
+    }
+  },
+  {
+    "qNo": "1.",
+    "question": "सड़क दुर्घटनाओं का प्रमुख कारण",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "चालक की गलती"
+    }
+  },
+  {
+    "qNo": "2.",
+    "question": "कौन सा चिह्न \"एक्सल लोड लिमिट\" को दर्शाता है?",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "3",
+      "text": ""
+    }
+  },
+  {
+    "qNo": "3.",
+    "question": "\"प्रवेश निषेध\" का चिन्ह कौन सा है?",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": ""
+    }
+  },
+  {
+    "qNo": "4.",
+    "question": "यह चिह्न दर्शाता है",
+    "imagePrefix": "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",
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "3",
+      "text": "नौका"
+    }
+  },
+  {
+    "qNo": "5.",
+    "question": "लंबी यात्राओं में एकाग्रता बनाए रखने के लिए आपको बार-बार रुकना चाहिए और",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "1",
+      "text": "एक बाकी है"
+    }
+  },
+  {
+    "qNo": "6.",
+    "question": "दो सेकंड का नियम क्या दर्शाता है?",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "3",
+      "text": "आगे वाले वाहन से सुरक्षित दूरी बनाए रखें।"
+    }
+  },
+  {
+    "qNo": "7.",
+    "question": "शिक्षार्थी लाइसेंस की वैधता",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "शिक्षार्थी लाइसेंस जारी होने की तारीख से 6 महीने तक वैध।"
+    }
+  },
+  {
+    "qNo": "8.",
+    "question": "आपको अपने वाहन द्वारा प्रदूषण उल्लंघन के मामले को आरटीओ के साथ निपटाना होगा।",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "7 दिन"
+    }
+  },
+  {
+    "qNo": "9.",
+    "question": "पार्किंग की अनुमति है",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "3",
+      "text": "जहां पार्किंग निषिद्ध नहीं है"
+    }
+  },
+  {
+    "qNo": "10.",
+    "question": "सभी मोटर वाहनों को कवर किया जाना चाहिए...",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "तृतीय पक्ष बीमा"
+    }
+  },
+  {
+    "qNo": "11.",
+    "question": "आपके पास मोटरसाइकिल चलाने का लर्नर्स लाइसेंस है...",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "3",
+      "text": "आप मोटरसाइकिल पर किसी अन्य व्यक्ति को नहीं ले जाएंगे, सिवाय इसके कि आप किसी ऐसे प्रशिक्षक से निर्देश प्राप्त करने जा रहे हों जिसके पास मोटरसाइकिल चलाने का वैध ड्राइविंग लाइसेंस हो।"
+    }
+  },
+  {
+    "qNo": "12.",
+    "question": "घाट सड़कों पर मध्यम आकार के मोटर वाहनों की अधिकतम अनुमेय गति…",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "35 किमी/घंटा"
+    }
+  },
+  {
+    "qNo": "15.",
+    "question": "बहु-लेन वाली सड़क पर गाड़ी चलाते समय, मैं लेन बदलूंगा और फिर लेन बदल लूंगा।",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "1",
+      "text": "उचित संकेत देकर"
+    }
+  },
+  {
+    "qNo": "1.",
+    "question": "आप खतरनाक ड्राइविंग से कैसे बच सकते हैं?",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "ब्रेक का उपयोग करने के लिए पहले से योजना बनाएं और कार्रवाई करें"
+    }
+  },
+  {
+    "qNo": "3.",
+    "question": "किस चिन्ह पर \"हाथगाड़ी निषिद्ध\" लिखा है?",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "1",
+      "text": ""
+    }
+  },
+  {
+    "qNo": "4.",
+    "question": "एक दुर्घटना में एक घायल व्यक्ति बेहोश हो गया है। हमें तुरंत क्या करना चाहिए?",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "1",
+      "text": "श्वसन मार्ग, श्वास, परिसंचरण"
+    }
+  },
+  {
+    "qNo": "6.",
+    "question": "रिवर्स ड्राइविंग केवल निम्नलिखित स्थितियों में ही अनुमत है:",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "1",
+      "text": "दिशा बदलने के लिए आवश्यक न्यूनतम दूरी"
+    }
+  },
+  {
+    "qNo": "12.",
+    "question": "सार्वजनिक स्थान पर अपंजीकृत वाहन का उपयोग करना",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "गैरकानूनी"
+      },
+      {
+        "slNo": "2",
+        "text": "कानूनी"
+      },
+      {
+        "slNo": "3",
+        "text": "यदि अत्यावश्यकता हो तो कानूनी सहायता ली जा सकती है।"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "1",
+      "text": "गैरकानूनी"
+    },
+    "savedAt": "2026-12-27T05:45:10.215Z"
+  },
+  {
+    "qNo": "8.",
+    "question": "कोहरे वाली लैंप का उपयोग किया जाता है",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "जब कोहरा हो।"
+    }
+  },
+  {
+    "qNo": "9.",
+    "question": "आप बाईं ओर से किसी वाहन को ओवरटेक कर सकते हैं यदि...",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "1",
+      "text": "उस वाहन का चालक दाहिनी ओर मुड़ने का संकेत देता है और सड़क के बीचोंबीच चला जाता है।"
+    }
+  },
+  {
+    "qNo": "15.",
+    "question": "आप किस परिस्थिति में ओवरटेक करने से बचेंगे?",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "एक मोड़ के बाद"
+      },
+      {
+        "slNo": "2",
+        "text": "एक वक्र पर"
+      },
+      {
+        "slNo": "3",
+        "text": "जब आगे का दृश्य स्पष्ट हो"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "एक वक्र पर"
+    },
+    "savedAt": "2026-12-27T05:46:06.085Z"
+  },
+  {
+    "qNo": "11.",
+    "question": "स्टॉप लाइन से क्या तात्पर्य है?",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "1",
+      "text": "सड़क जंक्शन या पैदल यात्री क्रॉसिंग के पास सफेद या पीले रंग की 5 सेंटीमीटर चौड़ी एक रेखा खींची जानी चाहिए।"
+    }
+  },
+  {
+    "qNo": "14.",
+    "question": "दो लेन वाले राजमार्ग पर बुनियादी नियम यह है कि",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "ओवरटेक करने के अलावा बाईं लेन में ही रहें।"
+      },
+      {
+        "slNo": "2",
+        "text": "सबसे कम यातायात वाली लेन में ही रहें"
+      },
+      {
+        "slNo": "3",
+        "text": "तेज़ गति पर हमेशा दाहिनी लेन में ही रहें"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "1",
+      "text": "ओवरटेक करने के अलावा बाईं लेन में ही रहें।"
+    },
+    "savedAt": "2026-12-27T05:45:41.176Z"
+  },
+  {
+    "qNo": "13.",
+    "question": "मालवाहक वाहन के केबिन में कितने व्यक्ति यात्रा कर सकते हैं?",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "3",
+      "text": "पंजीकरण प्रमाण पत्र में दर्ज व्यक्तियों की संख्या के बराबर"
+    }
+  },
+  {
+    "qNo": "15.",
+    "question": "यदि वर्दीधारी अधिकारी द्वारा निर्देश दिया जाए",
+    "imagePrefix": null,
+    "options": [],
+    "selectedAnswer": {
+      "slNo": "3",
+      "text": "आज्ञा का पालन करना"
+    }
+  },
+  {
+    "qNo": "1.",
+    "question": "पेट्रोल से चलने वाले वाहन के निकास से निकलने वाला प्रमुख घटक है",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "कार्बन डाईऑक्साइड"
+      },
+      {
+        "slNo": "2",
+        "text": "कार्बन मोनोआक्साइड"
+      },
+      {
+        "slNo": "3",
+        "text": "सल्फर डाइऑक्साइड"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "कार्बन मोनोआक्साइड"
+    },
+    "savedAt": "2026-12-27T05:32:03.375Z"
+  },
+  {
+    "qNo": "2.",
+    "question": "स्टीयरिंग जाम होने के क्या कारण हो सकते हैं?",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "बहुत घिसा हुआ टायर"
+      },
+      {
+        "slNo": "2",
+        "text": "टायर में अत्यधिक हवा भरी हुई है"
+      },
+      {
+        "slNo": "3",
+        "text": "कम हवा वाला टायर"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "3",
+      "text": "कम हवा वाला टायर"
+    },
+    "savedAt": "2026-12-27T05:32:18.582Z"
+  },
+  {
+    "qNo": "3.",
+    "question": "कौन सा चिन्ह \"अनिवार्य रूप से दाएँ मुड़ना\" दर्शाता है?",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": ""
+      },
+      {
+        "slNo": "2",
+        "text": ""
+      },
+      {
+        "slNo": "3",
+        "text": ""
+      },
+      {
+        "slNo": "4",
+        "text": ""
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": ""
+    },
+    "savedAt": "2026-12-27T05:32:29.212Z"
+  },
+  {
+    "qNo": "5.",
+    "question": "कौन सा चिन्ह \"पैदल यात्री निषिद्ध\" को दर्शाता है?",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": ""
+      },
+      {
+        "slNo": "2",
+        "text": ""
+      },
+      {
+        "slNo": "3",
+        "text": ""
+      },
+      {
+        "slNo": "4",
+        "text": ""
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "3",
+      "text": ""
+    },
+    "savedAt": "2026-12-27T05:32:45.713Z"
+  },
+  {
+    "qNo": "7.",
+    "question": "यह चिन्ह क्या दर्शाता है?",
+    "imagePrefix": "iVBORw0KGgoAAAANSUhEUgAAAJMAAACTCAYAAAH94huDAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFxEAABcRAcom8z8AAMrPSURB",
+    "options": [
+      {
+        "slNo": "1",
+        "text": "दाहिनी ओर से प्रवेश वर्जित"
+      },
+      {
+        "slNo": "2",
+        "text": "बायीं ओर से प्रवेश वर्जित"
+      },
+      {
+        "slNo": "3",
+        "text": "अंदर आना मन है"
+      },
+      {
+        "slNo": "4",
+        "text": "ओवरटेकिंग निषिद्ध"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "4",
+      "text": "ओवरटेकिंग निषिद्ध"
+    },
+    "savedAt": "2026-12-27T05:33:18.008Z"
+  },
+  {
+    "qNo": "10.",
+    "question": "यह चिन्ह क्या दर्शाता है?",
+    "imagePrefix": "iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAYAAAECOzBCAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFxEAABcRAcom8z8AAMo9SURB",
+    "options": [
+      {
+        "slNo": "1",
+        "text": "अंदर आना मन है"
+      },
+      {
+        "slNo": "2",
+        "text": "वन वे ट्रैफ़िक/एक तरफ़ा रास्ता"
+      },
+      {
+        "slNo": "3",
+        "text": "दोनों तरफ के वाहनों का प्रवेश वर्जित"
+      },
+      {
+        "slNo": "4",
+        "text": "ओवरटेकिंग निषिद्ध"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "वन वे ट्रैफ़िक/एक तरफ़ा रास्ता"
+    },
+    "savedAt": "2026-12-27T05:33:53.801Z"
+  },
+  {
+    "qNo": "2.",
+    "question": "निम्नलिखित चिह्न दर्शाता है...",
+    "imagePrefix": "/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/",
+    "options": [
+      {
+        "slNo": "1",
+        "text": "अस्पताल"
+      },
+      {
+        "slNo": "2",
+        "text": "विश्राम स्थल"
+      },
+      {
+        "slNo": "3",
+        "text": "प्राथमिक चिकित्सा केंद्र"
+      },
+      {
+        "slNo": "4",
+        "text": "पेट्रोल पंप"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "विश्राम स्थल"
+    },
+    "savedAt": "2026-12-27T05:42:34.975Z"
+  },
+  {
+    "qNo": "13.",
+    "question": "यह चिन्ह क्या दर्शाता है?",
+    "imagePrefix": "iVBORw0KGgoAAAANSUhEUgAAAJ0AAACdCAYAAAHZIUpAAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFxEAABcRAcom8z8AADaoSURB",
+    "options": [
+      {
+        "slNo": "1",
+        "text": "अनिवार्य एकतरफा"
+      },
+      {
+        "slNo": "2",
+        "text": "सीधे जाना अनिवार्य है"
+      },
+      {
+        "slNo": "3",
+        "text": "कोई साइड सड़क नहीं"
+      },
+      {
+        "slNo": "4",
+        "text": "एक दिशात्मक यातायात"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "सीधे जाना अनिवार्य है"
+    },
+    "savedAt": "2026-12-27T05:34:14.373Z"
+  },
+  {
+    "qNo": "15.",
+    "question": "आपको अपना वाहन रिवर्स नहीं करना चाहिए।",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "एक व्यस्त सड़क पर"
+      },
+      {
+        "slNo": "2",
+        "text": "एकतरफा सड़क पर"
+      },
+      {
+        "slNo": "3",
+        "text": "ऊपर के सभी"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "3",
+      "text": "ऊपर के सभी"
+    },
+    "savedAt": "2026-12-27T05:34:38.272Z"
+  },
+  {
+    "qNo": "16.",
+    "question": "यदि आप बाएं मुड़ने का इरादा रखते हैं, तो आपको अपने वाहन को इस स्थिति में रखना चाहिए:",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "मध्य लेन"
+      },
+      {
+        "slNo": "2",
+        "text": "बाएँ हाथ वाली लेन"
+      },
+      {
+        "slNo": "3",
+        "text": "सड़क के किनारे"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "बाएँ हाथ वाली लेन"
+    },
+    "savedAt": "2026-12-27T05:34:51.081Z"
+  },
+  {
+    "qNo": "17.",
+    "question": "घिसे-पिटे टायरों के साथ गाड़ी चलाना खतरनाक है, क्योंकि",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "वाहन तेजी से रफ्तार पकड़ लेता है"
+      },
+      {
+        "slNo": "2",
+        "text": "सड़क पर इसकी पकड़ बहुत कम है।"
+      },
+      {
+        "slNo": "3",
+        "text": "इसमें सड़क पर पकड़ बहुत ज्यादा है।"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "सड़क पर इसकी पकड़ बहुत कम है।"
+    },
+    "savedAt": "2026-12-27T05:35:04.205Z"
+  },
+  {
+    "qNo": "18.",
+    "question": "इनमें से कौन सी चीज़ रात में आपकी दृश्यता को कम कर सकती है?",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "रंगीन चश्मे"
+      },
+      {
+        "slNo": "2",
+        "text": "विंड शील्ड पर सन कंट्रोल फिल्म"
+      },
+      {
+        "slNo": "3",
+        "text": "दोनों"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "3",
+      "text": "दोनों"
+    },
+    "savedAt": "2026-12-27T05:35:18.327Z"
+  },
+  {
+    "qNo": "19.",
+    "question": "जब आप किसी मुख्य सड़क पर गाड़ी चला रहे हों और कोई दूसरा वाहन बगल की सड़क से पीछे की ओर आ रहा हो, तो आपको क्या करना चाहिए?",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "सड़क के दूसरी ओर चले जाओ"
+      },
+      {
+        "slNo": "2",
+        "text": "गति बढ़ाओ और जल्दी से निकल जाओ"
+      },
+      {
+        "slNo": "3",
+        "text": "अपना हॉर्न बजाएं और रुकने के लिए तैयार रहें"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "3",
+      "text": "अपना हॉर्न बजाएं और रुकने के लिए तैयार रहें"
+    },
+    "savedAt": "2026-12-27T05:35:32.526Z"
+  },
+  {
+    "qNo": "20.",
+    "question": "निजी वाहन की नंबर प्लेट का रंग क्या होता है?",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "काले रंग की पृष्ठभूमि पर पीले रंग के अक्षर और संख्याएँ"
+      },
+      {
+        "slNo": "2",
+        "text": "पीले रंग की पृष्ठभूमि पर काले अक्षर और संख्याएँ"
+      },
+      {
+        "slNo": "3",
+        "text": "सफेद पृष्ठभूमि पर काले अक्षर और संख्याएँ"
+      },
+      {
+        "slNo": "4",
+        "text": "काले रंग की पृष्ठभूमि पर सफेद अक्षरों और संख्याओं के साथ 3।"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "3",
+      "text": "सफेद पृष्ठभूमि पर काले अक्षर और संख्याएँ"
+    },
+    "savedAt": "2026-12-27T05:35:40.451Z"
+  },
+  {
+    "qNo": "21.",
+    "question": "जब आप किसी वाहन को खतरनाक स्थिति में छोड़ देते हैं, तो आप कानून प्रवर्तन एजेंसियों के खिलाफ कार्रवाई को न्योता दे रहे होते हैं।",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "धारा 121"
+      },
+      {
+        "slNo": "2",
+        "text": "धारा 122"
+      },
+      {
+        "slNo": "3",
+        "text": "धारा 185"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "धारा 122"
+    },
+    "savedAt": "2026-12-27T05:35:55.793Z"
+  },
+  {
+    "qNo": "22.",
+    "question": "\"टेल-गेटिंग\" क्या है?",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "किसी वाहन के बहुत करीब खतरनाक तरीके से गाड़ी चलाना"
+      },
+      {
+        "slNo": "2",
+        "text": "आगे चल रहे वाहन से सुरक्षित दूरी बनाए रखते हुए गति को आनुपातिक रूप से नियंत्रित करें।"
+      },
+      {
+        "slNo": "3",
+        "text": "आगे चल रहे वाहन से कम से कम 7 मीटर की दूरी बनाए रखें।"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "1",
+      "text": "किसी वाहन के बहुत करीब खतरनाक तरीके से गाड़ी चलाना"
+    },
+    "savedAt": "2026-12-27T05:36:12.480Z"
+  },
+  {
+    "qNo": "23.",
+    "question": "नई कार पर लगने वाला एकमुश्त टैक्स इसके लिए है।",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "जब तक वाहन का पंजीकरण रद्द नहीं हो जाता"
+      },
+      {
+        "slNo": "2",
+        "text": "15 साल"
+      },
+      {
+        "slNo": "3",
+        "text": "5 साल"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "15 साल"
+    },
+    "savedAt": "2026-12-27T05:36:27.718Z"
+  },
+  {
+    "qNo": "25.",
+    "question": "_______ का मतलब है सक्षम अधिकारी द्वारा नोटिफ़ाई किया गया कोई इलाका या इलाका जहाँ साउंड सिग्नल का इस्तेमाल मना है",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "ध्वनि क्षेत्र"
+      },
+      {
+        "slNo": "2",
+        "text": "मौन क्षेत्र"
+      },
+      {
+        "slNo": "3",
+        "text": "स्कूल क्षेत्र"
+      },
+      {
+        "slNo": "4",
+        "text": "निर्माण क्षेत्र"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "मौन क्षेत्र"
+    },
+    "savedAt": "2026-12-27T05:36:55.826Z"
+  },
+  {
+    "qNo": "1.",
+    "question": "तेज गति से गाड़ी चलाना",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "इससे आपको बेहतर ईंधन दक्षता मिलती है।"
+      },
+      {
+        "slNo": "2",
+        "text": "अपनी यात्रा के लिए कम समय लें"
+      },
+      {
+        "slNo": "3",
+        "text": "खतरे पर प्रतिक्रिया करने के लिए लगने वाले समय को कम करता है"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "3",
+      "text": "खतरे पर प्रतिक्रिया करने के लिए लगने वाले समय को कम करता है"
+    },
+    "savedAt": "2026-12-27T05:42:27.509Z"
+  },
+  {
+    "qNo": "3.",
+    "question": "कौन सा चिन्ह \"केवल आगे बढ़ना अनिवार्य है\" दर्शाता है?",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": ""
+      },
+      {
+        "slNo": "2",
+        "text": ""
+      },
+      {
+        "slNo": "3",
+        "text": ""
+      },
+      {
+        "slNo": "4",
+        "text": ""
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "4",
+      "text": ""
+    },
+    "savedAt": "2026-12-27T05:42:45.414Z"
+  },
+  {
+    "qNo": "4.",
+    "question": "आप चलने ही वाले हैं, आपको हमेशा",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "अपने दर्पणों का उपयोग करके पीछे देखें और उचित संकेत दें।"
+      },
+      {
+        "slNo": "2",
+        "text": "इंडिकेटर के साथ बाईं ओर सिग्नल दें और आगे बढ़ें"
+      },
+      {
+        "slNo": "3",
+        "text": "केवल बाईं ओर के दर्पण का उपयोग करें और तुरंत आगे बढ़ें।"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "1",
+      "text": "अपने दर्पणों का उपयोग करके पीछे देखें और उचित संकेत दें।"
+    },
+    "savedAt": "2026-12-27T05:42:59.007Z"
+  },
+  {
+    "qNo": "5.",
+    "question": "किस चिन्ह पर \"सुरक्षित रेलवे क्रॉसिंग 200 मीटर\" लिखा है?",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": ""
+      },
+      {
+        "slNo": "2",
+        "text": ""
+      },
+      {
+        "slNo": "3",
+        "text": ""
+      },
+      {
+        "slNo": "4",
+        "text": ""
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "4",
+      "text": ""
+    },
+    "savedAt": "2026-12-27T05:43:09.326Z"
+  },
+  {
+    "qNo": "6.",
+    "question": "आपको अपने हॉर्न का उपयोग किस लिए करना चाहिए?",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "दूसरों को आपकी उपस्थिति के बारे में सूचित करने के लिए"
+      },
+      {
+        "slNo": "2",
+        "text": "आपको मार्ग का अधिकार देने के लिए"
+      },
+      {
+        "slNo": "3",
+        "text": "अपनी झुंझलाहट को व्यक्त करने के लिए"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "1",
+      "text": "दूसरों को आपकी उपस्थिति के बारे में सूचित करने के लिए"
+    },
+    "savedAt": "2026-12-27T05:43:23.458Z"
+  },
+  {
+    "qNo": "7.",
+    "question": "आपको एक डिनर पार्टी में आमंत्रित किया गया है। आप जानते हैं कि आपको रात में गाड़ी चलानी पड़ेगी। ऐसे में आपके लिए सबसे अच्छा विकल्प क्या होगा?",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "केवल दो पेग शराब पिएं"
+      },
+      {
+        "slNo": "2",
+        "text": "बिल्कुल भी शराब का सेवन न करें"
+      },
+      {
+        "slNo": "3",
+        "text": "शराब के साथ गर्म भोजन करें।"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "बिल्कुल भी शराब का सेवन न करें"
+    },
+    "savedAt": "2026-12-27T05:43:48.297Z"
+  },
+  {
+    "qNo": "8.",
+    "question": "जहां सड़क पर लगातार पीली रेखा खींची गई हो, वहां वाहन को…",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "पीली रेखा को न छुएं और न ही पार करें।"
+      },
+      {
+        "slNo": "2",
+        "text": "केवल पीली रेखा के दाईं ओर से ही ओवरटेक करने की अनुमति है।"
+      },
+      {
+        "slNo": "3",
+        "text": "आगे चल रहे वाहन को ओवरटेक करते समय ही लाइन पार करें।"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "1",
+      "text": "पीली रेखा को न छुएं और न ही पार करें।"
+    },
+    "savedAt": "2026-12-27T05:44:05.667Z"
+  },
+  {
+    "qNo": "10.",
+    "question": "वाहन बीमा की वैधता",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "6 महीने"
+      },
+      {
+        "slNo": "2",
+        "text": "1 वर्ष"
+      },
+      {
+        "slNo": "3",
+        "text": "2 साल"
+      },
+      {
+        "slNo": "4",
+        "text": "3 वर्ष"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "1 वर्ष"
+    },
+    "savedAt": "2026-12-27T05:44:42.180Z"
+  },
+  {
+    "qNo": "11.",
+    "question": "गोल चक्कर पर",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "प्रवेश करने वाले यातायात को प्राथमिकता प्राप्त है।"
+      },
+      {
+        "slNo": "2",
+        "text": "मौजूदा यातायात को मार्ग का अधिकार है"
+      },
+      {
+        "slNo": "3",
+        "text": "गोलचक्कर पर यातायात को प्राथमिकता दी जाती है।"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "3",
+      "text": "गोलचक्कर पर यातायात को प्राथमिकता दी जाती है।"
+    },
+    "savedAt": "2026-12-27T05:45:00.537Z"
+  },
+  {
+    "qNo": "13.",
+    "question": "किसी भी मोटर वाहन के चालक को हॉर्न नहीं बजाना चाहिए",
+    "imagePrefix": null,
+    "options": [
+      {
+        "slNo": "1",
+        "text": "राजमार्ग"
+      },
+      {
+        "slNo": "2",
+        "text": "प्राधिकरण की अधिसूचना द्वारा निषिद्ध क्षेत्र"
+      },
+      {
+        "slNo": "3",
+        "text": "ग्रामीण सड़कें"
+      }
+    ],
+    "selectedAnswer": {
+      "slNo": "2",
+      "text": "प्राधिकरण की अधिसूचना द्वारा निषिद्ध क्षेत्र"
+    },
+    "savedAt": "2026-12-27T05:45:26.605Z"
+  }
+]
